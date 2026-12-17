@@ -9,7 +9,6 @@
 - [README.md](file:///botworkspace/variousreleases/README.md): Repository overview and verification command.
 - **Stored Archival PDFs (Strictly Immutable)**:
   - `CV_EN.pdf`, `CV_EN_reportlab.pdf`, `CV_DE.pdf`, `CV_RU.pdf`: Multilingual curriculum vitae releases.
-  - `FABLE.pdf`: Formal logic and mathematical exposition release.
   - `output.pdf` and `output_white.pdf`: Compiled presentation slide decks (dark and light themes).
 - **Presentation Source and HTML Snapshots**:
   - `antivibecoding.odp`: OpenDocument Presentation slide deck.

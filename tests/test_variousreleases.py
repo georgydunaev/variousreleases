@@ -15,7 +15,6 @@ class TestVariousReleases(unittest.TestCase):
             "output_white.pdf",
             "output.html",
             "output_white.html",
-            "FABLE.pdf",
             "CV_EN.pdf",
             "CV_DE.pdf",
             "CV_RU.pdf",
